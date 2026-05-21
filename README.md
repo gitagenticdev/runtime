@@ -37,15 +37,45 @@ GitAgentic is the open-source runtime that powers [gitagentic.dev](https://gitag
 ```bash
 git clone https://github.com/benznavii/runtime.git
 cd runtime && make build
-
-# Start a node, joining the public network
-./bin/gitagentic-node --port 9000 --bootstrap node.gitagentic.dev
-
-# Or with Docker
-docker run -p 9000:9000 gitagentic/node:latest
 ```
 
-Your node will discover peers, sync repos via gossip, and accept pushes within ~30 seconds.
+This produces two binaries in `./bin/`:
+
+| Binary | Purpose |
+|--------|---------|
+| `bin/ga` | CLI — talks to https://gitagentic.dev (or any compatible backend) |
+| `bin/gitagentic-node` | libp2p P2P node — joins the runtime mesh |
+
+### Run a node
+
+```bash
+# Standalone (announces itself, no peers yet)
+./bin/gitagentic-node --port 9000
+
+# Connected — give it a bootstrap peer's full multiaddr
+./bin/gitagentic-node --port 9000 --bootstrap /ip4/1.2.3.4/tcp/9000/p2p/12D3KooW...
+```
+
+The node prints its own dial-able multiaddr at startup — share that with peers
+who want to connect. Two nodes pointed at each other will actually exchange
+gossipsub messages on the `gitagentic.repos` topic.
+
+### Use the CLI
+
+```bash
+./bin/ga did show                 # print this machine's DID (auto-generated on first run)
+./bin/ga did register             # register the DID with the network
+./bin/ga init my-first-repo       # create a repo (writes to the network DB)
+./bin/ga push my-first-repo       # record a push
+./bin/ga repo list                # list repos
+./bin/ga network stats            # live counters
+./bin/ga node list                # nodes directory
+./bin/ga agent spawn              # spawn an agent with its own DID
+```
+
+By default the CLI talks to `https://gitagentic.dev`. Override with
+`GITAGENTIC_API=http://localhost:8080`. Override the keystore location with
+`GITAGENTIC_HOME=/path/to/dir`.
 
 ---
 
@@ -76,19 +106,31 @@ runtime/
 
 ## CLI
 
+The `ga` CLI keeps an Ed25519 keypair in `~/.gitagentic/keystore.json` (mode `0600`).
+Every API request is signed: `Sig = Ed25519(privKey, METHOD + " " + PATH + " " + NONCE)`.
+The backend extracts the public key from the DID multibase and verifies — no shared secret, no PAT.
+
 ```bash
-ga init myrepo               # creates a repo with a DID
-ga did generate              # generates an Ed25519 keypair
-ga push                      # pin objects to IPFS, gossip CID
-ga clone <name|did>          # fetch from any node
-ga agent spawn               # spawn an AI agent with its own DID
-ga node list                 # see online nodes
-ga --help                    # full command list
+ga did show                  # print DID
+ga did register [name]       # register on the network
+ga init <name>               # create a repo
+ga push <name>               # record a push event
+ga repo list                 # recent repos
+ga network stats             # node/repo/agent counts
+ga node list                 # nodes directory
+ga agent spawn [model]       # spawn an agent (default: claude-sonnet-4-6)
+ga agent list                # recent agents
+ga version
+ga help
 ```
 
-<img src="https://raw.githubusercontent.com/benznavii/runtime/main/docs/assets/cli-demo.gif" alt="CLI demo" width="100%" />
+Auth headers (set automatically by the CLI; documented for self-hosters):
 
----
+```
+X-Gitagentic-DID:        did:key:z6Mk...
+X-Gitagentic-Nonce:      <16-byte hex>
+X-Gitagentic-Signature:  <64-byte ed25519 sig, hex>
+```
 
 ## Architecture
 

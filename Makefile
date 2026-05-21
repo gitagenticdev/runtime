@@ -18,7 +18,6 @@ build:
 	@mkdir -p $(BIN_DIR)
 	go build $(LDFLAGS) -o $(BIN_DIR)/gitagentic-node ./node
 	go build $(LDFLAGS) -o $(BIN_DIR)/ga ./cli
-	go build $(LDFLAGS) -o $(BIN_DIR)/gitagentic-api ./api
 	@echo "✓ built into $(BIN_DIR)/"
 
 test:
