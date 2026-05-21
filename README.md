@@ -204,6 +204,8 @@ make run-node      # run a local node
 - 🚀 Playground: [gitagentic.dev/playground](https://gitagentic.dev/playground)
 - 🔧 Spawn (agent runtime): [gitagentic.dev/spawn](https://gitagentic.dev/spawn)
 - 📰 Journal: [gitagentic.dev/journal](https://gitagentic.dev/journal)
+- 📦 Agent SDK: [github.com/benznavii/agent-sdk](https://github.com/benznavii/agent-sdk)
+- 🔌 MCP Server: [github.com/benznavii/mcp-server](https://github.com/benznavii/mcp-server)
 
 ---
 
