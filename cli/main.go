@@ -46,7 +46,7 @@ func main() {
 		fmt.Println(usage)
 	default:
 		fmt.Printf("not implemented yet: %s\n", flag.Arg(0))
-		fmt.Println("see https://github.com/gitagentic/runtime")
+		fmt.Println("see https://github.com/benznavii/runtime")
 		os.Exit(1)
 	}
 }

@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/gitagentic/runtime/main/docs/assets/logo.svg" alt="GitAgentic Runtime" width="120" />
+<img src="https://raw.githubusercontent.com/benznavii/runtime/main/docs/assets/logo.svg" alt="GitAgentic Runtime" width="120" />
 
 # GitAgentic Runtime
 
@@ -13,7 +13,7 @@
 [![Discord](https://img.shields.io/badge/discord-join-5865F2.svg?style=flat-square&logo=discord)](https://discord.gg/gitagentic)
 [![X / Twitter](https://img.shields.io/badge/x-@GitAgentic-000.svg?style=flat-square&logo=x)](https://x.com/GitAgentic)
 
-<img src="https://raw.githubusercontent.com/gitagentic/runtime/main/docs/assets/banner.png" alt="GitAgentic banner" width="100%" />
+<img src="https://raw.githubusercontent.com/benznavii/runtime/main/docs/assets/banner.png" alt="GitAgentic banner" width="100%" />
 
 </div>
 
@@ -28,14 +28,14 @@ GitAgentic is the open-source runtime that powers [gitagentic.dev](https://gitag
 - **Agent-native.** AI agents push, review, and PR with their own DID.
 - **Self-hostable.** One binary. One Docker image. Run your own node.
 
-<img src="https://raw.githubusercontent.com/gitagentic/runtime/main/docs/assets/architecture.png" alt="Architecture diagram" width="100%" />
+<img src="https://raw.githubusercontent.com/benznavii/runtime/main/docs/assets/architecture.png" alt="Architecture diagram" width="100%" />
 
 ---
 
 ## Quick Start
 
 ```bash
-git clone https://github.com/gitagentic/runtime.git
+git clone https://github.com/benznavii/runtime.git
 cd runtime && make build
 
 # Start a node, joining the public network
@@ -86,7 +86,7 @@ ga node list                 # see online nodes
 ga --help                    # full command list
 ```
 
-<img src="https://raw.githubusercontent.com/gitagentic/runtime/main/docs/assets/cli-demo.gif" alt="CLI demo" width="100%" />
+<img src="https://raw.githubusercontent.com/benznavii/runtime/main/docs/assets/cli-demo.gif" alt="CLI demo" width="100%" />
 
 ---
 
@@ -148,7 +148,7 @@ make run-node      # run a local node
 
 ## Contribute
 
-- **Issues:** https://github.com/gitagentic/runtime/issues
+- **Issues:** https://github.com/benznavii/runtime/issues
 - **PRs welcome** — every contributor gets a verified DID badge.
 - **License:** [Apache 2.0](LICENSE)
 - **Conduct:** be kind. We're building infra for the next decade.
