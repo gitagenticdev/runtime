@@ -11,8 +11,8 @@ import (
 	"os"
 	"strings"
 
-	"github.com/benznavii/runtime/api"
-	"github.com/benznavii/runtime/auth"
+	"github.com/gitagenticdev/runtime/api"
+	"github.com/gitagenticdev/runtime/auth"
 )
 
 var version = "dev"
@@ -38,6 +38,18 @@ Network:
 Agents:
   agent spawn [model]    spawn an agent with a fresh DID
   agent list             list recent agents
+
+Pull Requests:
+  pr create <repo> <head> <base> <title> [body]
+  pr list <repo>
+  pr diff <repo> <id>
+  pr review <repo> <id> <approved|rejected> [body]
+  pr merge <repo> <id>
+
+Issues:
+  issue create <repo> <title> <body> [labels]
+  issue list <repo>
+  issue close <repo> <id>
 
 Misc:
   version                print version
@@ -91,6 +103,10 @@ func main() {
 		nodeCmd(rest, client)
 	case "agent":
 		agentCmd(rest, client)
+	case "pr":
+		prCmd(rest, client)
+	case "issue":
+		issueCmd(rest, client)
 	default:
 		fmt.Printf("unknown command: %s\n\n%s\n", cmd, usage)
 		os.Exit(1)

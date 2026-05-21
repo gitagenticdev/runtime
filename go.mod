@@ -1,4 +1,4 @@
-module github.com/benznavii/runtime
+module github.com/gitagenticdev/runtime
 
 go 1.22.0
 

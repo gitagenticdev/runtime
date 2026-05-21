@@ -31,7 +31,7 @@ import (
 	"github.com/libp2p/go-libp2p/core/peer"
 	"github.com/multiformats/go-multiaddr"
 
-	"github.com/benznavii/runtime/auth"
+	"github.com/gitagenticdev/runtime/auth"
 )
 
 var version = "dev"

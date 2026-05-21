@@ -16,7 +16,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/benznavii/runtime/auth"
+	"github.com/gitagenticdev/runtime/auth"
 )
 
 // Client signs requests with a DID and talks to a GitAgentic backend.

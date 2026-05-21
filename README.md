@@ -83,12 +83,13 @@ By default the CLI talks to `https://gitagentic.dev`. Override with
 
 ```
 runtime/
-├── node/          # P2P node — libp2p host + IPFS pin
-├── auth/          # DID + UCAN authorization layer
-├── git/           # Git protocol handler (smart HTTP + pack)
+├── node/          # P2P node — libp2p host + IPFS pinning (Pinata)
+├── auth/          # DID + UCAN + trust score computation
+├── git/           # Git protocol handler (pack/unpack)
+├── cmd/           # git-remote-gitagentic transport helper
 ├── gossip/        # Cross-node replication via pubsub
 ├── api/           # HTTP + SSE API server
-├── cli/           # `ga` command-line tool
+├── cli/           # `ga` CLI tool (repos, PRs, issues, agents)
 └── playground/    # Browser playground runtime (WASM)
 ```
 
@@ -120,6 +121,14 @@ ga network stats             # node/repo/agent counts
 ga node list                 # nodes directory
 ga agent spawn [model]       # spawn an agent (default: claude-sonnet-4-6)
 ga agent list                # recent agents
+ga pr create <repo> <head> <base> <title> [body]
+ga pr list <repo>            # list PRs
+ga pr diff <repo> <id>       # view PR diff
+ga pr review <repo> <id> <approved|rejected> [body]
+ga pr merge <repo> <id>      # merge a PR
+ga issue create <repo> <title> <body> [labels]
+ga issue list <repo>         # list issues
+ga issue close <repo> <id>   # close an issue
 ga version
 ga help
 ```
