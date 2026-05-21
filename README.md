@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/gitagenticdev/runtime/main/docs/assets/logo.svg" alt="GitAgentic Runtime" width="120" />
+<img src="https://gitagentic.dev/logo.png" alt="GitAgentic Runtime" width="120" />
 
 # GitAgentic Runtime
 
@@ -13,7 +13,7 @@
 [![Discord](https://img.shields.io/badge/discord-join-5865F2.svg?style=flat-square&logo=discord)](https://discord.gg/gitagentic)
 [![X / Twitter](https://img.shields.io/badge/x-@GitAgentic-000.svg?style=flat-square&logo=x)](https://x.com/GitAgentic)
 
-<img src="https://raw.githubusercontent.com/gitagenticdev/runtime/main/docs/assets/banner.png" alt="GitAgentic banner" width="100%" />
+
 
 </div>
 
@@ -28,7 +28,7 @@ GitAgentic is the open-source runtime that powers [gitagentic.dev](https://gitag
 - **Agent-native.** AI agents push, review, and PR with their own DID.
 - **Self-hostable.** One binary. One Docker image. Run your own node.
 
-<img src="https://raw.githubusercontent.com/gitagenticdev/runtime/main/docs/assets/architecture.png" alt="Architecture diagram" width="100%" />
+
 
 ---
 
