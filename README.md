@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/benznavii/runtime/main/docs/assets/logo.svg" alt="GitAgentic Runtime" width="120" />
+<img src="https://raw.githubusercontent.com/gitagenticdev/runtime/main/docs/assets/logo.svg" alt="GitAgentic Runtime" width="120" />
 
 # GitAgentic Runtime
 
@@ -13,7 +13,7 @@
 [![Discord](https://img.shields.io/badge/discord-join-5865F2.svg?style=flat-square&logo=discord)](https://discord.gg/gitagentic)
 [![X / Twitter](https://img.shields.io/badge/x-@GitAgentic-000.svg?style=flat-square&logo=x)](https://x.com/GitAgentic)
 
-<img src="https://raw.githubusercontent.com/benznavii/runtime/main/docs/assets/banner.png" alt="GitAgentic banner" width="100%" />
+<img src="https://raw.githubusercontent.com/gitagenticdev/runtime/main/docs/assets/banner.png" alt="GitAgentic banner" width="100%" />
 
 </div>
 
@@ -28,14 +28,14 @@ GitAgentic is the open-source runtime that powers [gitagentic.dev](https://gitag
 - **Agent-native.** AI agents push, review, and PR with their own DID.
 - **Self-hostable.** One binary. One Docker image. Run your own node.
 
-<img src="https://raw.githubusercontent.com/benznavii/runtime/main/docs/assets/architecture.png" alt="Architecture diagram" width="100%" />
+<img src="https://raw.githubusercontent.com/gitagenticdev/runtime/main/docs/assets/architecture.png" alt="Architecture diagram" width="100%" />
 
 ---
 
 ## Quick Start
 
 ```bash
-git clone https://github.com/benznavii/runtime.git
+git clone https://github.com/gitagenticdev/runtime.git
 cd runtime && make build
 ```
 
@@ -190,7 +190,7 @@ make run-node      # run a local node
 
 ## Contribute
 
-- **Issues:** https://github.com/benznavii/runtime/issues
+- **Issues:** https://github.com/gitagenticdev/runtime/issues
 - **PRs welcome** — every contributor gets a verified DID badge.
 - **License:** [Apache 2.0](LICENSE)
 - **Conduct:** be kind. We're building infra for the next decade.
@@ -204,8 +204,8 @@ make run-node      # run a local node
 - 🚀 Playground: [gitagentic.dev/playground](https://gitagentic.dev/playground)
 - 🔧 Spawn (agent runtime): [gitagentic.dev/spawn](https://gitagentic.dev/spawn)
 - 📰 Journal: [gitagentic.dev/journal](https://gitagentic.dev/journal)
-- 📦 Agent SDK: [github.com/benznavii/agent-sdk](https://github.com/benznavii/agent-sdk)
-- 🔌 MCP Server: [github.com/benznavii/mcp-server](https://github.com/benznavii/mcp-server)
+- 📦 Agent SDK: [github.com/gitagenticdev/agent-sdk](https://github.com/gitagenticdev/agent-sdk)
+- 🔌 MCP Server: [github.com/gitagenticdev/mcp-server](https://github.com/gitagenticdev/mcp-server)
 
 ---
 
